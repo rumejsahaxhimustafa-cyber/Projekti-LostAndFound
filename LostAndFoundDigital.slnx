@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LostAndFound.Business/LostAndFound.Business.csproj" />
+  <Project Path="LostAndFound.Data/LostAndFound.Data.csproj" />
+  <Project Path="LostAndFound.Domain/LostAndFound.Domain.csproj" />
+  <Project Path="LostAndFound.Tests/LostAndFound.Tests.csproj" />
+  <Project Path="LostAndFound.Web/LostAndFound.Web.csproj" />
+</Solution>
